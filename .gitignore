@@ -7,3 +7,4 @@ mlflow.db
 mlruns/
 *.zip
 CloudProject_Demo-RAG.pdf
+!.env.example

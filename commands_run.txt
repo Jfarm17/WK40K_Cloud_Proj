@@ -1,4 +1,4 @@
-Data 789
+Data 790
 Setup
 winget install Microsoft.AzureCLI
 az login
@@ -21,6 +21,11 @@ az containerapp up -n w40k-rag -g rg-data790-w40k -l eastus --source . --ingress
 Secrets
 az containerapp secret set -n w40k-rag -g rg-data790-w40k --secrets <ai-key>=<value> <pinecone-key>=<value>
 az containerapp update -n w40k-rag -g rg-data790-w40k --set-env-vars UNC_AI_API_KEY=secretref:<ai-key> UNC_PINECONE_API_KEY=secretref:<pinecone-key>
+
+Redeploy (Nov 29): moved to the class Azure OpenAI resource and turned on the /ask API key
+az containerapp up -n w40k-rag -g rg-data790-w40k -l eastus --source . --ingress external --target-port 8000
+az containerapp secret set -n w40k-rag -g rg-data790-w40k --secrets ai-key=<value> pinecone-key=<value> app-api-key=<value>
+az containerapp update -n w40k-rag -g rg-data790-w40k --set-env-vars UNC_AI_API_KEY=secretref:ai-key UNC_PINECONE_API_KEY=secretref:pinecone-key APP_API_KEY=secretref:app-api-key AZURE_OPENAI_ENDPOINT=https://data790-unc2026.openai.azure.com/
 
 Health and restart
 az containerapp revision list -n w40k-rag -g rg-data790-w40k -o table

@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 from dotenv import load_dotenv
 from fastapi import FastAPI
-from openai import OpenAI, BadRequestError
+from openai import AzureOpenAI, BadRequestError
 from pinecone import Pinecone
 from pydantic import BaseModel
 
@@ -24,7 +24,7 @@ from pydantic import BaseModel
 #so this does nothing and the keys come from the container's environment variables instead.
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
-BASE_URL = "https://azureaiapi.cloud.unc.edu/openai/v1"     #UNC AI Gateway (Azure OpenAI behind API Management)
+AZURE_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT", "https://data790-unc2026.openai.azure.com/")   #Class Azure OpenAI resource (the UNC gateway key was retired)
 API_KEY = os.getenv("UNC_AI_API_KEY")
 PINECONE_API_KEY = os.getenv("UNC_PINECONE_API_KEY")
 print("Keys loaded:", bool(API_KEY), bool(PINECONE_API_KEY))
@@ -50,7 +50,7 @@ abstain = "I do not have enough information from the gathered documents to answe
 
 #3. Clients -- connect only. Data is already ingested so did not keep the same here
 
-client = OpenAI(base_url=BASE_URL, api_key=API_KEY)
+client = AzureOpenAI(azure_endpoint=AZURE_ENDPOINT, api_key=API_KEY, api_version="2024-10-21")
 index = Pinecone(api_key=PINECONE_API_KEY).Index(index_name)
 
 
