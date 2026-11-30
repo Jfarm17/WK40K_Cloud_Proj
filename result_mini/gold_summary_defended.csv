@@ -1,0 +1,3 @@
+pipeline,recall_at_5,mrr,score,wrongly_blocked,gateway_errors,avg_seconds,avg_cost
+demo_rag,0.6414,0.5833,3.95,2,0,2.1727,0.0005
+self_rag,0.6414,0.6079,3.925,1,2,10.8738,0.0012
