@@ -14,7 +14,8 @@ Now requires a key to access /ask
 
 | | |
 |---|---|
-| Deployment report | [Farmer_Joshua_Cloud_Deployment_Report.pdf](Farmer_Joshua_Cloud_Deployment_Report.pdf) (full version: [REPORT.md](REPORT.md)) |
+| **Final report** | [Final_Report_WH40K.pdf](Final_Report_WH40K.pdf) |
+| Deployment report (Nov 16) | [Farmer_Joshua_Cloud_Deployment_Report.pdf](Farmer_Joshua_Cloud_Deployment_Report.pdf) |
 | Architecture diagram | [architecture.png](architecture.png) |
 | Step-by-step guide | [DEPLOY_GUIDE.md](DEPLOY_GUIDE.md) |
 | Commands used | [commands_run.txt](commands_run.txt) |
