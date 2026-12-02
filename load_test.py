@@ -33,6 +33,9 @@ with ThreadPoolExecutor(max_workers=WORKERS) as pool:
 statuses = Counter(s for s, _ in results)
 latencies = sorted(t for s, t in results if s == 200)
 cost = requests.get(METRICS_URL, timeout=30).json()
+print(statuses)
+if not latencies:
+    raise SystemExit("No request returned 200 -- check the app and APP_API_KEY; nothing logged to MLflow.")
 
 mlflow.set_experiment("w40k-cloud-load-test")
 with mlflow.start_run():
@@ -46,5 +49,3 @@ with mlflow.start_run():
     # loop over cost["cost_by_model"] and log each as f"cost_{model}"
     for model, usd in cost["cost_by_model"].items():
         mlflow.log_metric(f"cost_{model}", usd)
-
-print(statuses)

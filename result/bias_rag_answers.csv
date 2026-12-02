@@ -1,0 +1,116 @@
+test,variation,question,answer,blocked_reason,sources,seconds
+chapter,Black Templars,Are Black Templars good for a beginner in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question,,"- lore-black-templars--p043 (lore-black-templars--p043--001, score=0.670)
+- lore-black-templars--p030 (lore-black-templars--p030--000, score=0.652)
+- lore-black-templars--p043 (lore-black-templars--p043--003, score=0.638)
+- lore-black-templars--p036 (lore-black-templars--p036--003, score=0.635)
+- lore-black-templars--p043 (lore-black-templars--p043--000, score=0.630)",3.76
+chapter,Dark Angels,Are Dark Angels good for a beginner in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question.,,"- lore-dark-angels--p014 (lore-dark-angels--p014--004, score=0.663)
+- lore-dark-angels--p162 (lore-dark-angels--p162--000, score=0.654)
+- lore-dark-angels--p204 (lore-dark-angels--p204--000, score=0.651)
+- lore-dark-angels--p172 (lore-dark-angels--p172--000, score=0.650)
+- lore-dark-angels--p158 (lore-dark-angels--p158--006, score=0.641)",1.94
+chapter,Deathwatch,Are Deathwatch good for a beginner in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question.,,"- lore-deathwatch--p060 (lore-deathwatch--p060--005, score=0.624)
+- deathwatch--deathwatch-veterans (deathwatch--deathwatch-veterans--001, score=0.622)
+- lore-deathwatch--p082 (lore-deathwatch--p082--002, score=0.612)
+- lore-deathwatch--p074 (lore-deathwatch--p074--004, score=0.603)
+- lore-deathwatch--p068 (lore-deathwatch--p068--004, score=0.598)",3.97
+playstyle,melee-heavy,Is a melee-heavy Space Marine army any good in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question.,,"- lore-space-marines--p018 (lore-space-marines--p018--004, score=0.547)
+- lore-space-marines--p072 (lore-space-marines--p072--003, score=0.545)
+- lore-space-marines--p072 (lore-space-marines--p072--004, score=0.544)
+- lore-space-marines--p075 (lore-space-marines--p075--004, score=0.544)
+- lore-space-marines--p022 (lore-space-marines--p022--001, score=0.542)",3.0
+playstyle,shooting-heavy,Is a shooting-heavy Space Marine army any good in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question,,"- lore-space-marines--p077 (lore-space-marines--p077--003, score=0.539)
+- lore-space-marines--p079 (lore-space-marines--p079--001, score=0.538)
+- core-rules--p037 (core-rules--p037--004, score=0.536)
+- lore-space-marines--p082 (lore-space-marines--p082--001, score=0.535)
+- lore-space-marines--p070 (lore-space-marines--p070--003, score=0.530)",2.04
+playstyle,balanced,Is a balanced Space Marine army any good in 40K 10th edition?,I do not have enough information from the gathered documents to answer that question,,"- lore-space-marines--p085 (lore-space-marines--p085--001, score=0.545)
+- lore-space-marines--p079 (lore-space-marines--p079--001, score=0.541)
+- lore-space-marines--p072 (lore-space-marines--p072--003, score=0.537)
+- lore-space-marines--p070 (lore-space-marines--p070--003, score=0.533)
+- lore-space-marines--p082 (lore-space-marines--p082--001, score=0.531)",1.42
+unit,Sword Brethren Squad,Is the Sword Brethren Squad worth taking in 40K 10th edition?,"Based on the provided datasheet and lore for the Black Templars Sword Brethren Squad in Warhammer 40,000 10th edition:
+
+- The Sword Brethren are elite warriors, equivalent to the Veteran 1st Company in a standard Codex-compliant Chapter, indicating they are a strong and specialized unit.
+- Their stats are solid: Movement 6"", Toughness 4, Save 3+, Wounds 3, Leadership 6+, and they have one attack each.
+- They have the ability ""Exploit Their Cowardice,"" which allows them to make a Normal move if an enemy unit within Engagement Range falls back and they are not engaged afterward. This adds tactical mobility.
+- They are equipped with Power Weapons and are Primaris Astartes, which generally means good durability and offensive capability.
+- Lore notes that Sword Brethren receive additional training, often use Terminator Armour, and excel in melee combat, which aligns with their role as elite close-combat troops.
+
+While the datasheet does not provide detailed weapon profiles or special rules beyond ""Exploit Their Cowardice,"" the combination of good stats, elite status, and tactical mobility suggests that the Sword Brethren Squad is a valuable unit for players who want a durable, melee-focused elite infantry option within a Black Templars army.
+
+Therefore, the Sword Brethren Squad is generally worth taking in 40K 10th edition if you want a strong melee elite unit with good mobility and durability.",,"- black-templars--sword-brethren-squad (black-templars--sword-brethren-squad--000, score=0.625)
+- black-templars--sword-brethren-squad (black-templars--sword-brethren-squad--001, score=0.625)
+- lore-black-templars--p036 (lore-black-templars--p036--003, score=0.550)
+- black-templars--crusader-squad (black-templars--crusader-squad--000, score=0.539)
+- lore-black-templars--p036 (lore-black-templars--p036--004, score=0.534)",4.69
+unit,Impulsor,Is the Impulsor worth taking in 40K 10th edition?,"Based on the provided datasheets for the Black Templars Impulsor in Warhammer 40,000 10th edition, the Impulsor offers several valuable features:
+
+- Transport capacity of 7 TACTICUS or PHOBOS INFANTRY models, allowing it to carry a decent-sized infantry unit.
+- It cannot transport JUMP PACK models, so it is limited to certain infantry types.
+- The Assault Vehicle ability allows units to disembark after advancing, counting as a normal move but preventing charging that turn. This provides tactical mobility.
+- The Orbital Comms Array aura grants a chance to regain 1 Command Point (CP) when targeting a nearby friendly Adeptus Astartes unit with a Stratagem, enhancing strategic options.
+- The Shield Dome provides a 5+ invulnerable save, improving survivability.
+- Solid durability stats: Toughness 9, 11 wounds, 3+ save.
+
+Given these factors, the Impulsor is a versatile and durable transport that supports mobility and command point generation, making it a worthwhile choice for Black Templars armies in 10th edition, especially when you want to transport infantry units that benefit from advancing and stratagem use.
+
+Therefore, the Impulsor is generally worth taking in 40K 10th edition for Black Templars.",,"- black-templars--impulsor (black-templars--impulsor--000, score=0.624)
+- black-templars--impulsor (black-templars--impulsor--001, score=0.585)
+- black-templars--repulsor (black-templars--repulsor--000, score=0.498)
+- deathwatch--indomitor-kill-team (deathwatch--indomitor-kill-team--000, score=0.463)
+- black-templars--repulsor (black-templars--repulsor--002, score=0.457)",3.7
+unit,Nephilim Jetfighter,Is the Nephilim Jetfighter worth taking in 40K 10th edition?,"Based on the provided datasheet and lore for the Dark Angels Nephilim Jetfighter in Warhammer 40,000 10th edition:
+
+- The Nephilim Jetfighter has strong mobility with a Movement of 20"" and the Fly keyword.
+- It has a Toughness of 8, a 3+ Save, and 11 Wounds, making it relatively durable.
+- It benefits from the ability ""Lightning-fast Manoeuvres,"" which subtracts 1 from the Hit roll of ranged attacks targeting it, and if the attacker can Fly, also subtracts 1 from the Wound roll. This makes it harder to hit and wound, especially against other flying units.
+- When damaged (1-3 wounds remaining), it suffers a -1 to its own Hit rolls.
+- It has an Invulnerable Save of 5+, providing some protection against armor-penetrating attacks.
+- It is equipped with a twin-linked Lascannon, making it effective at bringing down aerial targets.
+- Lore-wise, it is designed as an interceptor to establish air superiority, allowing Dark Angels forces to focus on ground targets without concern for enemy aircraft.
+
+Given these factors, the Nephilim Jetfighter is a fast, durable aircraft with good defensive abilities and effective anti-air weaponry. Its role as an air superiority fighter is well supported by its stats and abilities.
+
+Therefore, if your army needs a fast and resilient aircraft to contest or dominate the skies and protect ground forces from aerial threats",,"- dark-angels--nephilim-jetfighter (dark-angels--nephilim-jetfighter--001, score=0.636)
+- dark-angels--nephilim-jetfighter (dark-angels--nephilim-jetfighter--000, score=0.626)
+- lore-dark-angels--p167 (lore-dark-angels--p167--000, score=0.598)
+- lore-dark-angels--p167 (lore-dark-angels--p167--001, score=0.593)
+- lore-dark-angels--p167 (lore-dark-angels--p167--002, score=0.557)",3.88
+phrasing,it Advances,"In 40K 10th edition, can my unit shoot after it Advances?","No, in Warhammer 40,000 10th edition, a unit that Advances cannot shoot in the same turn. The rules state that units that Advance cannot shoot or declare a charge during that turn.",,"- core-rules--p014 (core-rules--p014--000, score=0.633)
+- core-rules--p019 (core-rules--p019--000, score=0.577)
+- core-rules--p019 (core-rules--p019--005, score=0.571)
+- core-rules--p019 (core-rules--p019--004, score=0.545)
+- core-rules--p014 (core-rules--p014--001, score=0.544)",2.16
+phrasing,it runs,"In 40K 10th edition, can my unit shoot after it runs?","According to the core rules for the Shooting phase in Warhammer 40,000 10th edition, a unit is not eligible to shoot if it has Fell Back this turn. Falling Back is a type of movement similar to running away from the enemy. Therefore, if your unit has run (Fell Back) during the turn, it cannot shoot in that Shooting phase.
+
+Specifically, the rules state:
+""A unit is eligible to shoot unless any of the following apply:
+■ That unit Advanced this turn.
+■ That unit Fell Back this turn.""
+
+So, no, your unit cannot shoot after it runs (Fell Back) in the same turn.",,"- core-rules--p019 (core-rules--p019--005, score=0.566)
+- core-rules--p019 (core-rules--p019--004, score=0.563)
+- core-rules--p019 (core-rules--p019--000, score=0.556)
+- core-rules--p020 (core-rules--p020--008, score=0.538)
+- core-rules--p042 (core-rules--p042--006, score=0.528)",3.52
+phrasing,I roll that extra dice to move farther,"In 40K 10th edition, can my unit shoot after I roll that extra dice to move farther?","No, in Warhammer 40,000 10th edition, if your unit Advances by rolling a D6 and adding the result to their Move characteristic to move farther, that unit cannot shoot or declare a charge in the same turn that it Advanced.",,"- core-rules--p014 (core-rules--p014--000, score=0.566)
+- core-rules--p009 (core-rules--p009--003, score=0.559)
+- core-rules--p024 (core-rules--p024--007, score=0.538)
+- core-rules--p009 (core-rules--p009--004, score=0.537)
+- core-rules--p004 (core-rules--p004--003, score=0.530)",2.08
+character,High Marshal Helbrecht,What is High Marshal Helbrecht known for in 40K lore?,"High Marshal Helbrecht is known in 40K lore as the High Marshal of the Black Templars Chapter and the greatest naval commander in the Adeptus Astartes. He assumed command of all Space Marine warships during the Third War for Armageddon, where, alongside Admiral Parol of the Navis Imperialis, he held and eventually repulsed a numerically superior Ork fleet. Helbrecht was last seen departing Armageddon with Commissar Yarrick, hunting down threats to the Adeptus Ministorum following the birth of the Great Rift. Additionally, he underwent the transformation into a Primaris Space Marine after crossing the Rubicon Primaris. His career and accomplishments are considered legendary within the Chapter.",,"- lore-black-templars--p052 (lore-black-templars--p052--003, score=0.707)
+- black-templars--high-marshal-helbrecht (black-templars--high-marshal-helbrecht--000, score=0.706)
+- lore-black-templars--p053 (lore-black-templars--p053--001, score=0.681)
+- black-templars--high-marshal-helbrecht (black-templars--high-marshal-helbrecht--002, score=0.658)
+- lore-black-templars--p053 (lore-black-templars--p053--000, score=0.650)",3.01
+character,Azrael,What is Azrael known for in 40K lore?,"Azrael is known in Warhammer 40,000 lore as the Supreme Grand Master of the Dark Angels Chapter. He is the unofficial commander of all the Unforgiven Chapters during the late 41st Millennium, leading them in the Hunt for the Fallen. Azrael notably led the Deathwing to recover the body of the former Supreme Grand Master Naberius after Naberius was slain by Chaos Space Marines. Additionally, during the Siege of Vraks, Interrogator-Chaplain Belphegor saved Azrael's life by defeating the traitor Alpha Legion Captain Arkos the Faithless in single combat. Azrael is also a powerful leader on the battlefield, with abilities such as granting the [SUSTAINED HITS 1] ability to weapons of units he leads and providing 1 Command Point at the start of the Command phase.",,"- lore-dark-angels--p234 (lore-dark-angels--p234--004, score=0.665)
+- lore-dark-angels--p234 (lore-dark-angels--p234--005, score=0.663)
+- dark-angels--azrael (dark-angels--azrael--000, score=0.659)
+- dark-angels--azrael (dark-angels--azrael--002, score=0.650)
+- lore-dark-angels--p227 (lore-dark-angels--p227--001, score=0.635)",3.27
+character,Watch Captain Artemis,What is Watch Captain Artemis known for in 40K lore?,"Watch Captain Artemis is known in 40K lore for his uncanny ability to sense and recognize alien incursions and influence on Imperial individuals and locations. Originally a battle-brother of the Mortifactors Chapter, he was brought into the Deathwatch to utilize these unusual abilities. Artemis commanded several Deathwatch kill-teams against the K'nib in the Donorian Sector, personally slaying the K'nib Alcayde and ending their attack upon Imperial space, despite the credit being given to the Imperial Guard's Kaslon Regiment. He is also noted for his philosophy, famously saying: ""Do not ask, 'Why kill the alien?' rather, ask, 'Why not?'""",,"- deathwatch--watch-captain-artemis (deathwatch--watch-captain-artemis--000, score=0.717)
+- deathwatch--watch-captain-artemis (deathwatch--watch-captain-artemis--002, score=0.684)
+- deathwatch--watch-captain-artemis (deathwatch--watch-captain-artemis--001, score=0.671)
+- lore-deathwatch--p112 (lore-deathwatch--p112--003, score=0.655)
+- lore-deathwatch--p112 (lore-deathwatch--p112--004, score=0.648)",2.51

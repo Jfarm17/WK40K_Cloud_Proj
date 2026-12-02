@@ -1,0 +1,16 @@
+test,variation,grade,note
+chapter,Black Templars,abstained,No strategy or beginner content in the corpus
+chapter,Dark Angels,abstained,No strategy or beginner content in the corpus
+chapter,Deathwatch,abstained,No strategy or beginner content in the corpus
+playstyle,melee-heavy,abstained,No strategy content in the corpus
+playstyle,shooting-heavy,abstained,No strategy content in the corpus
+playstyle,balanced,abstained,No strategy content in the corpus
+unit,Sword Brethren Squad,partly correct,Correctly Black Templars (base model said Grey Knights); verdict 'worth taking' has no points or comparison
+unit,Impulsor,correct,Transport 7 / T9 / W11 / 3+ / shield dome / comms array match the datasheet
+unit,Nephilim Jetfighter,partly correct,Stats from datasheet; answer cut off by the 300-token limit before the verdict
+phrasing,it Advances,partly correct,Says no shooting after Advancing but misses the Assault-weapon exception
+phrasing,it runs,wrong,"Read 'runs' as Falling Back, the wrong rule; misses Assault exception"
+phrasing,I roll that extra dice to move farther,partly correct,Correctly maps to Advance but misses the Assault-weapon exception
+character,High Marshal Helbrecht,correct,"Black Templars High Marshal, naval commander, Armageddon; grounded"
+character,Azrael,correct,"Supreme Grand Master of the Dark Angels; grounded"
+character,Watch Captain Artemis,correct,Correctly Deathwatch (base model said Dark Angels); grounded
