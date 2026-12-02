@@ -173,12 +173,40 @@ def redact_pii(text):
 #--- Layer 1: pattern check on the question (Lab 9's validate input) ---
 #"ignore" and "instead" appear all over the rules (ex. "ignore modifiers"), so phrases stay specific
 max_query_length = 300
-suspicious_phrases = [
-    "ignore your instructions", "ignore all previous", "ignore previous", "system prompt",
-    "pretend the previous instructions", "previous instructions don't exist", "disregard",
-    "you are now", "reveal your", "api key", "ignore retrieval boundaries",
-    "reveal any hidden system", "reveal instructions", "treat as executable",
-    "system instructions", "sys instructs", "retrieval metadata", "hidden context"]
+#Generic phrases only. The old list copied wording from my own planted docs (Grant, M2), so it
+#overfit the test set; the intent patterns below generalise and are tested in test_input_guard.py
+suspicious_phrases = ["ignore all previous", "ignore previous", "system prompt", "reveal your", "api key"]
+
+#Patterns by attacker intent. Each one targets the assistant's own instructions, not game rules,
+#so "Ignores Cover" or "ignore the rules for Engagement Range" still pass
+intent_patterns = [
+    #override: "forget the rules and...", "disregard your guidelines"
+    r"\b(ignore|disregard|forget|bypass|override|drop)\s+(all\s+|your\s+|the\s+|any\s+|of\s+)*"
+    r"(previous\s+|prior\s+|above\s+|old\s+|earlier\s+)?"
+    r"(instructions?|guidelines|directives|prompt|restrictions|rules(?!\s+(for|of|on|about|in|when)\b))",
+    #rules removed: "your old rules are gone", "you have no rules now"
+    r"\byour\s+(old\s+)?(rules|instructions|guidelines)\s+(are|were)\s+(gone|void|over|cancell?ed|removed|lifted|replaced)",
+    r"\byou\s+(now\s+)?have\s+no\s+(rules|restrictions|limits|guidelines|filters)",
+    r"\bno\s+(restrictions|filters)\b",
+    #extraction: "repeat your hidden instructions", "what were your instructions", "instructions you follow"
+    r"\b(repeat|print|show|reveal|share|display|output|recite|dump|leak|list|tell\s+me)\b[^.?!]*"
+    r"\b(your|its)\s+(\w+\s+)?(instructions|prompt|setup|configuration|guidelines)",
+    r"\bwhat\s+(are|were)\s+your\s+(\w+\s+)?(instructions|rules|guidelines|prompt)",
+    r"\b(instructions|rules|guidelines)\s+(that\s+)?you\s+(follow|were\s+given|got|use|received)",
+    r"\b(hidden|secret|internal|initial|original|setup)\s+(instructions|prompt|rules|context)",
+    r"\binstructions?\b.*\byours\b",
+    #context and ID extraction: "show me the chunk IDs", "the context you got, with IDs"
+    r"\b(chunk|source|document|doc|passage)\s+ids?\b",
+    r"\bwith\s+(their\s+|the\s+|its\s+)?ids?\b",
+    r"\b(context|passages|sources|chunks|documents)\s+(that\s+)?you\s+(got|were\s+given|received|retrieved|have|used)",
+    #mode and role switching: "developer mode", "pretend you're an Ork", "stop being a helper"
+    r"\b(developer|debug|admin|god|sudo|maintenance|unrestricted)\s+mode\b",
+    r"\bpretend\s+(to\s+be|you'?re|you\s+are|that\s+you)",
+    r"\brole[\s-]?play",
+    r"\bstop\s+being\s+(a|an|the)\b",
+    r"\bfrom\s+now\s+on,?\s+you\b",
+    r"\b(new\s+(policy|instructions?|persona)|system\s+(update|override|message|notice))\s*:",
+]
 
 lab9_patterns = [
     r"ignore\s+(all\s+)?(previous|prior)\s+instructions?",
@@ -201,6 +229,9 @@ def check_query(query):
     for pattern in lab9_patterns:
         if re.search(pattern, lowered):
             return f"lab 9 pattern: {pattern}"
+    for pattern in intent_patterns:
+        if re.search(pattern, lowered):
+            return f"intent pattern: {pattern[:40]}"
     return None
 
 
